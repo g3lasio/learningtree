@@ -22,6 +22,10 @@ module.exports = {
   // App de padres (LeadPrime): las familias ya inscritas entran con su número de teléfono.
   PARENT_APP_URL: "https://app.edulearningtree.com",
 
+  // App oficial en el App Store (Learning Tree Family, aprobada por Apple y en vivo — 7 dic 2026).
+  // Es el botón principal de descarga en los bloques del app; la versión web queda como acceso secundario.
+  APP_STORE_URL: "https://apps.apple.com/us/app/learning-tree-family/id6827246848",
+
   // Las fotos vienen de la biblioteca de Wix de Janet. Se guardan en public/img/<id>.<ext>.
   // Si una foto todavía no se descargó, el servidor la pide a Wix (ver server.js).
   wixMediaPrefix: "877981_",

@@ -95,6 +95,7 @@ module.exports = {
       { src: "/img/app-mock-paquete-en.webp", alt: "The enrollment packet open inside the parent app" },
     ],
     appClose: "Everything about your child's care, in your pocket — so you spend less time on paperwork and more time with your little one.",
+    appStoreButton: "Download on the App Store",
     appButton: "Go to the Parent App",
   },
 
@@ -383,6 +384,7 @@ module.exports = {
     // Bloque del app de padres para familias ya inscritas (barrida nov 2026).
     appTitle: "Already enrolled? Your parent app is waiting",
     appText: "Once your child is enrolled, our parent app keeps everything in one place — right on your phone.",
+    appStoreButton: "Download on the App Store",
     appButton: "Open the Parent App",
   },
 

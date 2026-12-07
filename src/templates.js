@@ -240,7 +240,8 @@ function home(c) {
     ${(h.appShots || []).map((s, i) => `<figure class="h-app-phone p${i + 1}"><img src="${esc(s.src)}" alt="${esc(s.alt)}" loading="lazy" decoding="async"></figure>`).join("\n    ")}
   </div>
   <p class="h-app-close">${esc(h.appClose)}</p>
-  <a class="btn-fill" href="${site.PARENT_APP_URL}">${esc(h.appButton)}</a>
+  <a class="btn-fill" href="${site.APP_STORE_URL}" target="_blank" rel="noopener">${esc(h.appStoreButton)}</a>
+  <p class="app-weblink"><a href="${site.PARENT_APP_URL}">${esc(h.appButton)}</a></p>
 </section>`;
   return layout(c, { title: h.title, description: h.description, path: "/", body, current: "home" });
 }
@@ -503,7 +504,8 @@ ${vaccinesModal(e.vaccines)}
 <section class="en-app">
   <h2>${esc(e.appTitle)}</h2>
   <p>${esc(e.appText)}</p>
-  <a class="btn-sq btn-dark" href="${site.PARENT_APP_URL}">${esc(e.appButton)}</a>
+  <a class="btn-sq btn-dark" href="${site.APP_STORE_URL}" target="_blank" rel="noopener">${esc(e.appStoreButton)}</a>
+  <p class="app-weblink"><a href="${site.PARENT_APP_URL}">${esc(e.appButton)}</a></p>
 </section>`;
   return layout(c, { title: e.title, description: e.description, path: "/enrollment", body, current: "enrollment" });
 }

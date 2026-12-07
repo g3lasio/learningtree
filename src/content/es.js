@@ -140,6 +140,7 @@ module.exports = {
       { src: "/img/app-mock-paquete-es.webp", alt: "El paquete de inscripción abierto dentro de la app para padres" },
     ],
     appClose: "Todo el cuidado de tu hijo, en tu bolsillo: menos tiempo en papeleo y más tiempo con tu pequeño.",
+    appStoreButton: "Descárgala en el App Store",
     appButton: "Ir al App para Padres",
   },
 
@@ -286,6 +287,7 @@ module.exports = {
     description: "Inscríbete en Learning Tree Family Child Care en Turlock en tres pasos. La cuota de inscripción es de $60 y se paga una vez en nuestro sistema seguro.",
     appTitle: "¿Ya te inscribiste? Tu app para padres te espera",
     appText: "Cuando tu hijo ya está inscrito, nuestra app para padres guarda todo en un solo lugar, en tu teléfono.",
+    appStoreButton: "Descárgala en el App Store",
     appButton: "Abrir la app para padres",
     h1: "Bienvenido al siguiente paso.",
     introLines: [

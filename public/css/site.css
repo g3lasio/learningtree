@@ -156,6 +156,9 @@ main { padding-top: var(--hh); }
 .h-app-list li::before { content: "• "; }
 .h-app-close { margin-top: 22px; }
 .h-app .btn-fill { margin-top: 34px; width: auto; padding: 0 26px; }
+/* Acceso web secundario bajo el botón del App Store (7 dic 2026) */
+.app-weblink { margin-top: 16px; font-size: 15px; }
+.app-weblink a { color: inherit; text-decoration: underline; }
 /* Mockups del app en abanico (27 nov 2026): marco y sombra suave van dentro de cada imagen */
 .h-app-phones { display: flex; justify-content: center; align-items: flex-end; margin: 40px auto 8px; max-width: 1090px; }
 .h-app-phone { margin: 0; flex: 0 1 336px; position: relative; }
