@@ -24,6 +24,24 @@ module.exports = {
     floatingBookTour: "Book a Tour",
     startEnrollment: "Start Enrollment",
     parentApp: "Parent App",
+    // Panel del App para Padres (7 dic 2026, propuesta aprobada por el dueño): el menú ya no
+    // manda directo a la web; abre este panel con las dos opciones de acceso (App Store o web).
+    parentPanel: {
+      title: "Learning Tree Family",
+      subtitle: "Your family's day, up close",
+      close: "Close",
+      iconAlt: "Learning Tree Family app icon",
+      recommended: "Recommended",
+      appTitle: "Download the app",
+      appText: "Notifications the moment they happen, photos of the day, and check-in in one tap. For iPhone and iPad.",
+      storeButton: "Download on the App Store",
+      webTitle: "Open it on the web",
+      webText: "The same access from any device — Android, computer or tablet — with nothing to install.",
+      webButton: "Open the Web App",
+      footPre: "Not a Learning Tree family yet? ",
+      footLink: "Start Enrollment",
+      footPost: " first — Janet activates your access with your phone number, and you sign in with a text-message code. No passwords.",
+    },
     skip: "Skip to Main Content",
     footer: {
       hours: "Daycare Hours: Monday – Friday 7:00 am - 11:00 pm",

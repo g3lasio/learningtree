@@ -117,6 +117,32 @@
     );
   }
 
+  // Panel del App para Padres: los botones "Parent App" (menú, menú del teléfono y pie) abren
+  // el panel con las dos opciones de acceso — App Store o web — en vez de mandar directo a la web.
+  const pa = $("#parent-app");
+  if (pa) {
+    let lastOpener = null;
+    const open = (btn) => {
+      lastOpener = btn;
+      // Si se abrió desde el menú del teléfono, ese menú se cierra primero.
+      const mm = $("#mobile-menu");
+      if (mm && !mm.hidden) {
+        const mmClose = $(".mobile-close", mm);
+        if (mmClose) mmClose.click();
+      }
+      pa.hidden = false;
+      $(".pa-x", pa).focus();
+    };
+    const hide = () => {
+      pa.hidden = true;
+      if (lastOpener) lastOpener.focus();
+    };
+    $$('[data-open-panel="parent-app"]').forEach((b) => b.addEventListener("click", () => open(b)));
+    $(".pa-x", pa).addEventListener("click", hide);
+    pa.addEventListener("click", (e) => { if (e.target === pa) hide(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !pa.hidden) hide(); });
+  }
+
   // Fecha de inicio: muestra "Choose a date" como en Wix y abre el calendario al tocarla.
   $$(".date-input").forEach((d) => {
     d.addEventListener("focus", () => {

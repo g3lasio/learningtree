@@ -83,6 +83,24 @@ module.exports = {
     floatingBookTour: "Programe una visita",
     startEnrollment: "Iniciar inscripción", // NUEVO (no existe en Wix). Confirmar el texto con Janet.
     parentApp: "App para padres",
+    // Panel del App para Padres (7 dic 2026, propuesta aprobada por el dueño): el menú ya no
+    // manda directo a la web; abre este panel con las dos opciones de acceso (App Store o web).
+    parentPanel: {
+      title: "Learning Tree Family",
+      subtitle: "El día de tu familia, de cerca",
+      close: "Cerrar",
+      iconAlt: "Ícono de la app Learning Tree Family",
+      recommended: "Recomendada",
+      appTitle: "Descarga el app",
+      appText: "Notificaciones al momento, fotos del día y check-in en un toque. Para iPhone y iPad.",
+      storeButton: "Descárgala en el App Store",
+      webTitle: "Ábrelo en la web",
+      webText: "El mismo acceso desde cualquier dispositivo — Android, computadora o tablet — sin instalar nada.",
+      webButton: "Abrir la Web App",
+      footPre: "¿Aún no eres familia de Learning Tree? Primero haz tu inscripción (",
+      footLink: "Start Enrollment",
+      footPost: ") — Janet activa tu acceso con tu número de teléfono y entras con un código por SMS. Sin contraseñas.",
+    },
     skip: "Ir al contenido principal",
     // En Wix el pie en español solo mostraba el copyright; desde la barrida de nov 2026 trae
     // las mismas líneas que el inglés (horario, contacto, licencia y privacidad), con los mismos datos.

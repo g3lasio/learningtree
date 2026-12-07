@@ -36,6 +36,38 @@ const chev = (dir = "down") => {
   return `<svg class="chev-${dir}" viewBox="${vb}" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>`;
 };
 
+// Logotipo de Apple para el botón negro del App Store (estilo del distintivo oficial).
+const appleSvg = `<svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>`;
+
+// Panel del App para Padres (7 dic 2026): el menú "Parent App" abre este panel con las dos
+// opciones de acceso — descargar el app del App Store o entrar por la web — en vez de mandar
+// directo a la web. Va en todas las páginas porque el encabezado es compartido.
+function parentAppPanel(c) {
+  const p = c.ui.parentPanel;
+  return `<div class="pa-panel" id="parent-app" hidden>
+  <div class="pa-box" role="dialog" aria-modal="true" aria-labelledby="pa-title">
+    <button type="button" class="pa-x" aria-label="${esc(p.close)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <img class="pa-icon" src="/img/parent-app-icon.png" alt="${esc(p.iconAlt)}" width="192" height="192">
+    <h2 id="pa-title">${esc(p.title)}</h2>
+    <p class="pa-sub">${esc(p.subtitle)}</p>
+    <div class="pa-opts">
+      <div class="pa-opt pa-opt-rec">
+        <span class="pa-tag">${esc(p.recommended)}</span>
+        <h3>${esc(p.appTitle)}</h3>
+        <p>${esc(p.appText)}</p>
+        <a class="pa-store" href="${site.APP_STORE_URL}" target="_blank" rel="noopener">${appleSvg}<span>${esc(p.storeButton)}</span></a>
+      </div>
+      <div class="pa-opt">
+        <h3>${esc(p.webTitle)}</h3>
+        <p>${esc(p.webText)}</p>
+        <a class="pa-web" href="${site.PARENT_APP_URL}">${esc(p.webButton)}</a>
+      </div>
+    </div>
+    <p class="pa-foot">${esc(p.footPre)}<a href="${href(c.lang, "enrollment")}">${esc(p.footLink)}</a>${esc(p.footPost)}</p>
+  </div>
+</div>`;
+}
+
 // Íconos de la barra fija de abajo en el teléfono (igual que la barra de acciones de Wix).
 const ICONS = {
   phone: '<path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/>',
@@ -115,7 +147,7 @@ ${description ? `<meta name="description" content="${esc(description)}">` : "<!-
       ${navLink("gallery", u.nav.gallery)}
       ${sub(u.nav.admissions, [["admissions", u.nav.gettingStarted], ["enrollment", u.nav.enrollment]])}
       ${navLink("contact", u.nav.contact)}
-      <li><a href="${site.PARENT_APP_URL}">${esc(u.parentApp)}</a></li>
+      <li><button type="button" class="pa-open" data-open-panel="parent-app" aria-haspopup="dialog">${esc(u.parentApp)}</button></li>
     </ul>
   </nav>
   ${startEnroll}
@@ -126,7 +158,7 @@ ${description ? `<meta name="description" content="${esc(description)}">` : "<!-
   <nav aria-label="${c.lang === "es" ? "Menú móvil" : "Menu Mobile"}">
     <ul>
       ${mobileItems.map(([k, l]) => `<li><a href="${href(c.lang, k)}"${current === k ? ' aria-current="page"' : ""}>${esc(l)}</a></li>`).join("\n      ")}
-      <li><a href="${site.PARENT_APP_URL}">${esc(u.parentApp)}</a></li>
+      <li><button type="button" class="pa-open" data-open-panel="parent-app" aria-haspopup="dialog">${esc(u.parentApp)}</button></li>
     </ul>
   </nav>
 </div>
@@ -137,6 +169,7 @@ ${footer(c)}
 <a class="float-tour" href="${site.bookTourUrl}">${esc(u.floatingBookTour)}</a>
 <button class="to-top" type="button" aria-label="${c.lang === "es" ? "Volver arriba" : "Back to top"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
 ${popup(c)}
+${parentAppPanel(c)}
 <nav class="action-bar" aria-label="${c.lang === "es" ? "Acciones rápidas" : "Quick actions"}">
   <a href="tel:+12094992779" aria-label="Phone">${icon("phone")}</a>
   <a href="mailto:${site.email}?subject=Join%20The%20Learning%20Tree%20Family" aria-label="Email">${icon("email")}</a>
@@ -162,7 +195,7 @@ function footer(c) {
     ${f.contactPrefix ? `<p>${esc(f.contactPrefix).replace(site.phone, `<a class="tel" href="tel:+12094992779">${site.phone}</a>`)} <a href="mailto:${site.email}">${site.email}</a></p>` : ""}
     <p class="copy">${esc(f.copyright)}</p>
     ${f.licensePrefix ? `<p class="copy">${esc(f.licensePrefix)} <a href="${prefix(c.lang)}/privacy-policy">${esc(f.privacy)}</a></p>` : ""}
-    <p class="copy"><a href="${site.PARENT_APP_URL}">${esc(c.ui.parentApp)}</a></p>
+    <p class="copy"><button type="button" class="pa-open pa-open-link" data-open-panel="parent-app" aria-haspopup="dialog">${esc(c.ui.parentApp)}</button></p>
   </div>
   <a class="footer-logo" href="${href(c.lang, "home")}"><img src="/img/a45c9f7ab14141b883ee04b0cd4ee1d6.png" alt="${esc(c.ui.logoAlt)}" width="105" height="105" loading="lazy"></a>
 </footer>`;
