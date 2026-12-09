@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300..500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=f72d5507">
+<link rel="stylesheet" href="/css/site.css?v=6a53550e">
 <script>/* ancho sin la barra de desplazamiento, para que las medidas sean las de Wix. Se vuelve a medir cuando ya hay barra. */(function(){function sb(){document.documentElement.style.setProperty("--sb",(window.innerWidth-document.documentElement.clientWidth)+"px")}sb();document.addEventListener("DOMContentLoaded",sb);window.addEventListener("load",sb);window.addEventListener("resize",sb)})()</script>
 </head>
 <body class="page-contact">
@@ -83,30 +83,30 @@
     <h1>Ponte en contacto</h1>
     <p class="ct-kicker">Estamos aquí para ti</p>
     <p class="ct-intro">No dudes en contactarnos si tienes alguna pregunta. Nuestro equipo está a tu disposición para brindarte la información y el apoyo que necesitas.</p>
-    <form class="contact-form" method="post" action="/api/contact" data-lang="es" novalidate aria-label="Contact us">
+    <form class="contact-form" method="post" action="/api/contact" data-lang="es" novalidate aria-label="Contáctanos">
       <div class="row2">
         <label><span class="lbl">Nombre <span class="req" aria-hidden="true">*</span></span><input name="first_name" type="text" autocomplete="given-name" required maxlength="100"></label>
         <label><span class="lbl">Apellido</span><input name="last_name" type="text" autocomplete="family-name" maxlength="100"></label>
       </div>
       <label><span class="lbl">Correo electrónico <span class="req" aria-hidden="true">*</span></span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
-      <label><span class="lbl">Phone <span class="req" aria-hidden="true">*</span></span>
-        <span class="phone"><select name="phone_country" aria-label="Country code"><option value="+1" selected label="🇺🇸">🇺🇸 United States (+1)</option><option value="+52" label="🇲🇽">🇲🇽 México (+52)</option></select><input name="phone" type="tel" autocomplete="tel-national" required maxlength="30"></span>
+      <label><span class="lbl">Teléfono <span class="req" aria-hidden="true">*</span></span>
+        <span class="phone"><select name="phone_country" aria-label="Código de país"><option value="+1" selected label="🇺🇸">🇺🇸 Estados Unidos (+1)</option><option value="+52" label="🇲🇽">🇲🇽 México (+52)</option></select><input name="phone" type="tel" autocomplete="tel-national" required maxlength="30"></span>
       </label>
-      <label><span class="lbl">Child's age <span class="req" aria-hidden="true">*</span></span>
+      <label><span class="lbl">Edad del niño <span class="req" aria-hidden="true">*</span></span>
         <select name="child_age" required>
           <option value="" selected disabled></option>
-          <option>Infant (6 weeks - 12 months)</option><option>Toddler (18 - 36 months)</option><option>Preschool (3 - 6 years)</option><option>More than one child</option>
+          <option>Bebé (6 semanas - 12 meses)</option><option>Pequeño (18 - 36 meses)</option><option>Preescolar (3 - 6 años)</option><option>Más de un niño</option>
         </select>
         <span class="field-error" hidden>Elige una opción.</span>
       </label>
-      <label><span class="lbl">Desired start date</span><input name="desired_start_date" type="text" class="date-input" placeholder="Choose a date" aria-description="Choose a date"></label>
-      <label><span class="lbl">How did you hear about us?</span>
+      <label><span class="lbl">Fecha de inicio deseada</span><input name="desired_start_date" type="text" class="date-input" placeholder="Elige una fecha" aria-description="Elige una fecha"></label>
+      <label><span class="lbl">¿Cómo se enteró de nosotros?</span>
         <select name="how_did_you_hear">
           <option value="" selected></option>
-          <option>Google</option><option>Instagram or Facebook</option><option>Friend or family</option><option>Drove by / neighborhood</option>
+          <option>Google</option><option>Instagram o Facebook</option><option>Un amigo o familiar</option><option>Pasé por el vecindario</option>
         </select>
       </label>
-      <label><span class="lbl">Anything else you would like us to know?</span><textarea name="message" rows="3" maxlength="3000"></textarea></label>
+      <label><span class="lbl">¿Algo más que le gustaría contarnos?</span><textarea name="message" rows="3" maxlength="3000"></textarea></label>
       <input type="hidden" name="lang" value="es">
       <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
       <button class="ct-submit" type="submit">Entregar</button>
@@ -142,13 +142,13 @@
 <button class="to-top" type="button" aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
 <div class="welcome" id="welcome" hidden>
   <div class="welcome-box" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
-    <button class="welcome-close" type="button" aria-label="Close">&times;</button>
-    <h2 id="welcome-title">A SPECIAL WELCOME TO NEW FAMILIES</h2>
-    <p>Pay your $60 enrollment fee online, and we’ll apply the full amount as a credit toward your first month tuition!</p>
-    <a class="btn-sq btn-dark" href="https://leadprime.chyrris.com/b/con-mv1u45l0xdnhov49m">Book a Tour</a>
+    <button class="welcome-close" type="button" aria-label="Cerrar">&times;</button>
+    <h2 id="welcome-title">UNA BIENVENIDA ESPECIAL PARA LAS FAMILIAS NUEVAS</h2>
+    <p>Paga tu cuota de inscripción de $60 en línea y aplicaremos el monto completo como crédito para tu primera mensualidad.</p>
+    <a class="btn-sq btn-dark" href="https://leadprime.chyrris.com/b/con-mv1u45l0xdnhov49m">Programa una visita</a>
   </div>
 </div>
-<button class="welcome-open" type="button" aria-label="Open welcome offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8h1a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1Zm-6-2a1 1 0 1 1 0 2h-1V6a1 1 0 0 1 1-1Zm-5 1a1 1 0 0 1 2 0v1h-1a1 1 0 0 1-1-1Zm2 14H7v-8h4v8Zm0-10H5V9h6v1Zm6 10h-4v-8h4v8Zm2-10h-6V9h6v1Z"/></svg></button>
+<button class="welcome-open" type="button" aria-label="Abrir la oferta de bienvenida"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8h1a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1Zm-6-2a1 1 0 1 1 0 2h-1V6a1 1 0 0 1 1-1Zm-5 1a1 1 0 0 1 2 0v1h-1a1 1 0 0 1-1-1Zm2 14H7v-8h4v8Zm0-10H5V9h6v1Zm6 10h-4v-8h4v8Zm2-10h-6V9h6v1Z"/></svg></button>
 <div class="pa-panel" id="parent-app" hidden>
   <div class="pa-box" role="dialog" aria-modal="true" aria-labelledby="pa-title">
     <button type="button" class="pa-x" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="1.6"/></svg></button>

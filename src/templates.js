@@ -515,9 +515,9 @@ function enrollment(c) {
 <section class="en-how">
   <h2>${esc(e.howH2)}</h2>
   <div class="en-steps">
-    <div class="en-col">${col(st[0])}${st[3] ? col(st[3]) : ""}</div>
+    <div class="en-col">${col(st[0])}</div>
     <div class="en-col">${col(st[1])}</div>
-    <div class="en-col">${col(st[2])}</div>
+    <div class="en-col">${col(st[2])}${st[3] ? col(st[3]) : ""}</div>
   </div>
 </section>
 <section class="en-need">
@@ -560,7 +560,7 @@ function contact(c) {
       </div>
       <label><span class="lbl">${esc(f.email)}${req}</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
       <label><span class="lbl">${esc(f.phone)}${req}</span>
-        <span class="phone"><select name="phone_country" aria-label="Country code"><option value="+1" selected label="🇺🇸">🇺🇸 United States (+1)</option><option value="+52" label="🇲🇽">🇲🇽 México (+52)</option></select><input name="phone" type="tel" autocomplete="tel-national" required maxlength="30"></span>
+        <span class="phone"><select name="phone_country" aria-label="${c.lang === "es" ? "Código de país" : "Country code"}"><option value="+1" selected label="🇺🇸">🇺🇸 ${c.lang === "es" ? "Estados Unidos" : "United States"} (+1)</option><option value="+52" label="🇲🇽">🇲🇽 México (+52)</option></select><input name="phone" type="tel" autocomplete="tel-national" required maxlength="30"></span>
       </label>
       <label><span class="lbl">${esc(f.childAge)}${req}</span>
         <select name="child_age" required>

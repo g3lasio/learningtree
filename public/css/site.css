@@ -577,7 +577,7 @@ main { padding-top: var(--hh); }
   .en-how h2 { font-size: calc(26 * var(--u)); line-height: calc(32 * var(--u)); }
   .en-steps { flex-direction: column; align-items: stretch; gap: calc(16 * var(--u)); margin: calc(24 * var(--u)) 0 0; }
   .en-col { display: contents; }
-  .en-col:first-child .en-step:last-child { order: 5; }
+  .en-col:last-child .en-step:last-child { order: 5; }
   .en-step { padding: calc(30 * var(--u)) calc(18 * var(--u)) calc(26 * var(--u)); }
   .en-need { padding: calc(40 * var(--u)) calc(20 * var(--u)); }
   .en-need h2 { font-size: calc(32 * var(--u)); line-height: calc(38 * var(--u)); }

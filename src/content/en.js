@@ -1,5 +1,5 @@
 // Texto exacto del sitio en inglés, copiado de edulearningtree.com el 25 nov 2026.
-// Las faltas de ortografía del original se dejan igual a propósito (por ejemplo "Inmunizations").
+// Las faltas de ortografía del original se dejan igual a propósito (la única corregida: "Immunizations", fix del 9-dic-2026).
 // img(id, ext, alt): id es el nombre de la foto en la biblioteca de Wix de Janet.
 const img = (id, ext, alt) => ({ id, ext, alt });
 
@@ -368,7 +368,7 @@ module.exports = {
       "Medical information",
       "Required signed forms",
     ],
-    immunizations: "Inmunizations",
+    immunizations: "Immunizations",
     immunizationsButton: "(Click for more information)",
     // Ventana de vacunas (copiada de Wix en inglés, 26 nov 2026).
     vaccines: {

@@ -111,12 +111,18 @@ module.exports = {
       licensePrefix: "Hogar de cuidado infantil familiar con licencia | Lic. CA #503912200 |",
       privacy: "Política de privacidad",
     },
-    // La ventana de $60 no apareció en español durante la revisión; se deja el texto en inglés. Confirmar.
-    popup: en.ui.popup,
+    // Ventana de $60 traducida al español (fix del 9-dic-2026; antes salía en inglés en el sitio ES).
+    popup: {
+      title: "UNA BIENVENIDA ESPECIAL PARA LAS FAMILIAS NUEVAS",
+      text: "Paga tu cuota de inscripción de $60 en línea y aplicaremos el monto completo como crédito para tu primera mensualidad.",
+      button: "Programa una visita",
+      close: "Cerrar",
+      open: "Abrir la oferta de bienvenida",
+    },
     previous: "Previo",
     next: "Próximo",
-    pfPrevious: "Previous",
-    pfNext: "Next",
+    pfPrevious: "Anterior",
+    pfNext: "Siguiente",
     pfLoop: false, // en español la primera colección solo tiene "Next" y la última solo "Previous"
   },
 
@@ -142,7 +148,7 @@ module.exports = {
     ],
     programsButton: "Más información",
     instagramH2: "Síguenos en Instagram",
-    instagramButton: "Follow @learningtreellc",
+    instagramButton: "Sigue a @learningtreellc",
     appTitle: "La app para padres de Learning Tree",
     appIntro: "La vida con pequeños ya es bastante ocupada. Nuestra app para padres guarda el día de tu hijo en un solo lugar tranquilo: sin perseguir papeles, sin notas perdidas y sin crear cuentas extra.",
     appPoints: [
@@ -376,12 +382,21 @@ module.exports = {
     h1: "Ponte en contacto",
     kicker: "Estamos aquí para ti",
     intro: "No dudes en contactarnos si tienes alguna pregunta. Nuestro equipo está a tu disposición para brindarte la información y el apoyo que necesitas.",
+    formTitle: "Contáctanos",
     fields: {
-      ...en.contact.fields, // Phone, Child's age, Desired start date, etc. siguen en inglés en Wix
+      // Todos los campos traducidos al español (fix del 9-dic-2026; en Wix la mitad seguía en inglés).
       firstName: "Nombre",
       lastName: "Apellido",
       email: "Correo electrónico",
+      phone: "Teléfono",
+      childAge: "Edad del niño",
+      childAgeOptions: ["Bebé (6 semanas - 12 meses)", "Pequeño (18 - 36 meses)", "Preescolar (3 - 6 años)", "Más de un niño"],
       chooseOption: "Elige una opción.",
+      startDate: "Fecha de inicio deseada",
+      startDatePlaceholder: "Elige una fecha",
+      heard: "¿Cómo se enteró de nosotros?",
+      heardOptions: ["Google", "Instagram o Facebook", "Un amigo o familiar", "Pasé por el vecindario"],
+      message: "¿Algo más que le gustaría contarnos?",
       submit: "Entregar",
     },
     hours: [
